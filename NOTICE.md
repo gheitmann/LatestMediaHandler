@@ -2,7 +2,7 @@
 
 This repository contains a port for **MediaPortal 1.39** (x86 and x64).
 
-* **Original project:** see NOTICE
+* **Original project:** https://github.com/andrewjswan/mediaportal-latest-media-handler (original by cul8er, maintained by ajs)
 * **Original licence:**  GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
 * **Changes in this repository:** target framework set to .NET Framework 4.7.2,
   references switched to the MediaPortal 1.39 assemblies, references to
