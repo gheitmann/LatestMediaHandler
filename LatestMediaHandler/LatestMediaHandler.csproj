@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4E7B5EA7-A01E-4E5A-A0CE-A3684A68376B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LatestMediaHandler</RootNamespace>
+    <AssemblyName>LatestMediaHandler</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>
+    </DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CheckForOverflowUnderflow>true</CheckForOverflowUnderflow>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ArgusTV.DataContracts">
+      <HintPath>..\External\ArgusTV.DataContracts.dll</HintPath>
+    </Reference>
+    <Reference Include="ArgusTV.ServiceProxy">
+      <HintPath>..\External\ArgusTV.ServiceProxy.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.GUIPlugins">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Common.GUIPlugins.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Utils">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Cornerstone">
+      <HintPath>..\External\Cornerstone.dll</HintPath>
+      <Aliases>RealCornerstone</Aliases>
+    </Reference>
+    <Reference Include="Databases">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Databases.dll</HintPath>
+    </Reference>
+    <Reference Include="Dialogs">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath>
+    </Reference>
+    <Reference Include="FanartHandler">
+      <HintPath>..\External\FanartHandler.dll</HintPath>
+    </Reference>
+    <Reference Include="Gentle.Common">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\Gentle.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Gentle.Framework">
+      <HintPath>..\External\Gentle.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="GUIPictures">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\GUIPictures.dll</HintPath>
+    </Reference>
+    <Reference Include="GUIVideos">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\GUIVideos.dll</HintPath>
+    </Reference>
+    <Reference Include="MediaInfo.Wrapper">
+      <HintPath>..\External\MediaInfo.Wrapper.dll</HintPath>
+    </Reference>
+    <Reference Include="MetadataExtractor">
+      <HintPath>..\External\MetadataExtractor.dll</HintPath>
+    </Reference>
+    <Reference Include="MovingPictures">
+      <HintPath>..\External\MovingPictures.dll</HintPath>
+    </Reference>
+    <Reference Include="MP-TVSeries">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\MP-TVSeries.dll</HintPath>
+    </Reference>
+    <Reference Include="mvCentral">
+      <HintPath>..\External\mvCentral.dll</HintPath>
+    </Reference>
+    <Reference Include="MyFilms">
+      <HintPath>..\External\MyFilms.dll</HintPath>
+    </Reference>
+    <Reference Include="NLog">
+      <HintPath>..\External\NLog.dll</HintPath>
+      <Aliases>LMHNLog</Aliases>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TvControl">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvControl.dll</HintPath>
+    </Reference>
+    <Reference Include="TVDatabase">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\TVDatabase.dll</HintPath>
+    </Reference>
+    <Reference Include="TvPlugin">
+      <HintPath>..\External\TvPlugin.dll</HintPath>
+    </Reference>
+    <Reference Include="Utils">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ExternalAccess.cs" />
+    <Compile Include="FanartImage.cs" />
+    <Compile Include="LatestArgusRecordingsHandler.cs" />
+    <Compile Include="LatestMediaHandlerSetup.cs">
+    </Compile>
+    <Compile Include="Latest.cs" />
+    <Compile Include="LatestMovingPicturesHandler.cs" />
+    <Compile Include="LatestMusicHandler.cs" />
+    <Compile Include="LatestMvCentralHandler.cs" />
+    <Compile Include="LatestMyFilmsHandler.cs" />
+    <Compile Include="LatestMyVideosHandler.cs" />
+    <Compile Include="LatestPictureHandler.cs" />
+    <Compile Include="LatestRecording.cs" />
+    <Compile Include="LatestReorgWorker.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="LatestsCollection.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="LatestsFacade.cs" />
+    <Compile Include="LatestTVRecordingsHandler.cs" />
+    <Compile Include="LatestTVAllRecordingsHandler.cs" />
+    <Compile Include="LatestTVRecordingsWorker.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="LatestTVSeriesHandler.cs" />
+    <Compile Include="MQTT.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="RecordingsCollection.cs" />
+    <Compile Include="ShowLMHDialog.cs" />
+    <Compile Include="RefreshWorker.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Translation.cs" />
+    <Compile Include="TVRecordingsThumbnailHandler.cs" />
+    <Compile Include="Utils.cs" />
+    <Compile Include="LatestMediaHandlerConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LatestMediaHandlerConfig.Designer.cs">
+      <DependentUpon>LatestMediaHandlerConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UtilsFanartHandler.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="LatestMediaHandlerConfig.resx">
+      <DependentUpon>LatestMediaHandlerConfig.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="LatestMediaHandler_Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\LatestMediaHandler_Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="LatestMediaHandler_Icon_Disabled.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\LatestMediaHandler_Icon_Disabled.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <PropertyGroup>
+    <PostBuildEvent>echo skip</PostBuildEvent>
+    <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
+        None
+    </ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
+  </PropertyGroup>
+</Project>
