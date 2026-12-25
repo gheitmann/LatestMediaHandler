@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/LatestMediaHandler-2.5.0.2026.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/LatestMediaHandler-2.5.0.2027.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -26,5 +26,10 @@ msbuild LatestMediaHandler/LatestMediaHandler.csproj /t:Rebuild /p:Configuration
 * builds against MediaPortal 1.39 (Release) with 0 errors
 * loads in both the x86 and the x64 MediaPortal 1.39 test client
 * package validated structurally and installed headless via MpeCore
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.
 
 Origin and licence: see `NOTICE.md`.
