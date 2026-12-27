@@ -1,4 +1,4 @@
-﻿using System.Reflection;
+using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using System.Security.Permissions;
@@ -38,5 +38,5 @@ using MediaPortal.Common.Utils;
 // You can specify all the values or you can default the Build and Revision Numbers 
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("2.5.0.2026")]
-[assembly: AssemblyFileVersion("2.5.0.2026")]
+[assembly: AssemblyVersion("2.5.0.2028")]
+[assembly: AssemblyFileVersion("2.5.0.2028")]

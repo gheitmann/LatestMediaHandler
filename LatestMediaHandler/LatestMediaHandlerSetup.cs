@@ -1087,7 +1087,6 @@ namespace LatestMediaHandler
 
       try
       {
-        List<Task> TaskList = new List<Task>();
         foreach (object obj in LatestsHandlers)
         {
           if (obj == null)
@@ -1095,54 +1094,39 @@ namespace LatestMediaHandler
             continue;
           }
 
-          Task task = null;
           if (obj is LatestMovingPicturesHandler)
           {
-            // logger.debug("*** InitFacade: LatestMovingPicturesHandler " + windowId);
-            task = new Task(((LatestMovingPicturesHandler)obj).InitFacade);
+            ((LatestMovingPicturesHandler)obj).InitFacade();
           }
           else if (obj is LatestMyVideosHandler)
           {
-            // logger.debug("*** InitFacade: LatestMyVideosHandler " + windowId);
-            task = new Task(((LatestMyVideosHandler)obj).InitFacade);
+            ((LatestMyVideosHandler)obj).InitFacade();
           }
           else if (obj is LatestMvCentralHandler)
           {
-            // logger.debug("*** InitFacade: LatestMvCentralHandler " + windowId);
-            task = new Task(((LatestMvCentralHandler)obj).InitFacade);
+            ((LatestMvCentralHandler)obj).InitFacade();
           }
           else if (obj is LatestTVSeriesHandler)
           {
-            // logger.debug("*** InitFacade: LatestTVSeriesHandler " + windowId);
-            task = new Task(((LatestTVSeriesHandler)obj).InitFacade);
+            ((LatestTVSeriesHandler)obj).InitFacade();
           }
           else if (obj is LatestMusicHandler)
           {
-            // logger.debug("*** InitFacade: LatestMusicHandler " + windowId);
-            task = new Task(((LatestMusicHandler)obj).InitFacade);
+            ((LatestMusicHandler)obj).InitFacade();
           }
           else if (obj is LatestTVAllRecordingsHandler)
           {
-            // logger.debug("*** InitFacade: LatestTVAllRecordingsHandler " + windowId);
-            task = new Task(((LatestTVAllRecordingsHandler)obj).InitFacade);
+            ((LatestTVAllRecordingsHandler)obj).InitFacade();
           }
           else if (obj is LatestPictureHandler)
           {
-            // logger.debug("*** InitFacade: LatestPictureHandler " + windowId);
-            task = new Task(((LatestPictureHandler)obj).InitFacade);
+            ((LatestPictureHandler)obj).InitFacade();
           }
           else if (obj is LatestMyFilmsHandler)
           {
-            // logger.debug("*** InitFacade: LatestMyFilmsHandler " + windowId);
-            task = new Task(((LatestMyFilmsHandler)obj).InitFacade);
-          }
-          if (task != null)
-          {
-            task.Start();
-            TaskList.Add(task);
+            ((LatestMyFilmsHandler)obj).InitFacade();
           }
         }
-        Task.WaitAll(TaskList.ToArray());
       }
       catch (Exception ex)
       {
@@ -1163,7 +1147,6 @@ namespace LatestMediaHandler
 
       try
       {
-        List<Task> TaskList = new List<Task>();
         foreach (object obj in LatestsHandlers)
         {
           if (obj == null)
@@ -1171,46 +1154,39 @@ namespace LatestMediaHandler
             continue;
           }
 
-          Task task = null;
           if (obj is LatestMovingPicturesHandler)
           {
-            task = new Task(((LatestMovingPicturesHandler)obj).DeInitFacade);
+            ((LatestMovingPicturesHandler)obj).DeInitFacade();
           }
           else if (obj is LatestMyVideosHandler)
           {
-            task = new Task(((LatestMyVideosHandler)obj).DeInitFacade);
+            ((LatestMyVideosHandler)obj).DeInitFacade();
           }
           else if (obj is LatestMvCentralHandler)
           {
-            task = new Task(((LatestMvCentralHandler)obj).DeInitFacade);
+            ((LatestMvCentralHandler)obj).DeInitFacade();
           }
           else if (obj is LatestTVSeriesHandler)
           {
-            task = new Task(((LatestTVSeriesHandler)obj).DeInitFacade);
+            ((LatestTVSeriesHandler)obj).DeInitFacade();
           }
           else if (obj is LatestMusicHandler)
           {
-            task = new Task(((LatestMusicHandler)obj).DeInitFacade);
+            ((LatestMusicHandler)obj).DeInitFacade();
           }
           else if (obj is LatestTVAllRecordingsHandler)
           {
-            task = new Task(((LatestTVAllRecordingsHandler)obj).DeInitFacade);
+            ((LatestTVAllRecordingsHandler)obj).DeInitFacade();
           }
           else if (obj is LatestPictureHandler)
           {
-            task = new Task(((LatestPictureHandler)obj).DeInitFacade);
+            ((LatestPictureHandler)obj).DeInitFacade();
           }
           else if (obj is LatestMyFilmsHandler)
           {
-            task = new Task(((LatestMyFilmsHandler)obj).DeInitFacade);
-          }
-          if (task != null)
-          {
-            task.Start();
-            TaskList.Add(task);
+            ((LatestMyFilmsHandler)obj).DeInitFacade();
           }
         }
-        Task.WaitAll(TaskList.ToArray());
       }
       catch (Exception ex)
       {

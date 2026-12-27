@@ -5,13 +5,13 @@
     2,
     5,
     0,
-    2027
+    2028
   ],
   "author": "ajs (maintained by yoavain, original by cul8er)",
   "homepage": "https://github.com/andrewjswan/mediaportal-latest-media-handler",
   "forum_page": "https://forum.team-mediaportal.com/threads/latest-media-handler-v2-3-x-000.132114/",
   "description": "The plugin basically supports pushing latest added media to your skin. * latest added pictures * latest added music * latest added videos * latest added series (tvseries) * latest added movies (moving pictures) * latest added movies (my films) * latest added videos (mvcentral) * latest added tv recordings",
-  "release_date": "2026-12-25T00:00:00",
+  "release_date": "2026-12-28T00:00:00",
   "files": [
     {
       "local": "packaging/payload/LatestMediaHandler.dll",

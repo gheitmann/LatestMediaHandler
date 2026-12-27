@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/LatestMediaHandler-2.5.0.2027.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/LatestMediaHandler-2.5.0.2028.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
