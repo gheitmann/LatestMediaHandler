@@ -1245,32 +1245,55 @@ namespace LatestMediaHandler
       }
     }
 
+    private static bool IsGuiThread()
+    {
+      string threadName = Thread.CurrentThread.Name;
+      return threadName == "MPMain" || threadName == "Config Main";
+    }
+
+    private static void RunOnGuiThread(GUIWindowManager.Callback callback)
+    {
+      if (IsGuiThread())
+      {
+        callback(0, 0, null);
+        return;
+      }
+      // SendThreadCallbackAndWait waits indefinitely for the GUI message loop;
+      // during shutdown the loop may already be gone, so never block then.
+      if (Utils.IsStopping)
+      {
+        return;
+      }
+      GUIWindowManager.SendThreadCallbackAndWait(callback, 0, 0, null);
+    }
+
     private void UpdateFacades()
     {
       try
       {
         if (!Utils.IsStopping && WindowsUsingFanartLatest.ContainsKey(Utils.ActiveWindowStr))
         {
-          // Start facade in thread
+          // InitFacade resolves/loads skin facades via GUIWindowManager.GetWindow
+          // and must run on the GUI thread (never on a worker thread).
+          RunOnGuiThread((p1, p2, data) =>
+          {
+            InitFacade();
+            return 0;
+          });
           new Thread(() =>
           {
-            // logger.Debug("Update facades begin: " + Utils.ActiveWindowStr);
-            InitFacade();
             StartTimers();
             GetLatestMediaInfoTV("WindowActivate");
-            // logger.Debug("Update facades end: " + Utils.ActiveWindowStr);
           }).Start();
         }
         else
         {
-          // Start facade in thread
-          new Thread(() =>
+          StopTimers();
+          RunOnGuiThread((p1, p2, data) =>
           {
-            // logger.Debug("Clean facades begin: " + Utils.ActiveWindowStr);
-            StopTimers();
             DeInitFacade();
-            // logger.Debug("Clean facades end: " + Utils.ActiveWindowStr);
-          }).Start();
+            return 0;
+          });
         }
       }
       catch (ThreadAbortException)
