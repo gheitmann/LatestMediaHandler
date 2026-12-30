@@ -63,24 +63,24 @@
       <HintPath>..\External\ArgusTV.ServiceProxy.dll</HintPath>
     </Reference>
     <Reference Include="Common.GUIPlugins">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Common.GUIPlugins.dll</HintPath>
+      <HintPath>..\External\Common.GUIPlugins.dll</HintPath>
     </Reference>
     <Reference Include="Common.Utils">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+      <HintPath>..\External\Common.Utils.dll</HintPath>
     </Reference>
     <Reference Include="Core">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
+      <HintPath>..\External\Core.dll</HintPath>
     </Reference>
     <Reference Include="Cornerstone">
       <HintPath>..\External\Cornerstone.dll</HintPath>
       <Aliases>RealCornerstone</Aliases>
     </Reference>
     <Reference Include="Databases">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Databases.dll</HintPath>
+      <HintPath>..\External\Databases.dll</HintPath>
     </Reference>
     <Reference Include="Dialogs">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath>
+      <HintPath>..\External\Dialogs.dll</HintPath>
     </Reference>
     <Reference Include="FanartHandler">
       <HintPath>..\External\FanartHandler.dll</HintPath>
@@ -93,10 +93,10 @@
       <HintPath>..\External\Gentle.Framework.dll</HintPath>
     </Reference>
     <Reference Include="GUIPictures">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\GUIPictures.dll</HintPath>
+      <HintPath>..\External\GUIPictures.dll</HintPath>
     </Reference>
     <Reference Include="GUIVideos">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\GUIVideos.dll</HintPath>
+      <HintPath>..\External\GUIVideos.dll</HintPath>
     </Reference>
     <Reference Include="MediaInfo.Wrapper">
       <HintPath>..\External\MediaInfo.Wrapper.dll</HintPath>
@@ -130,7 +130,7 @@
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
     <Reference Include="TvControl">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvControl.dll</HintPath>
+      <HintPath>..\External\TvControl.dll</HintPath>
     </Reference>
     <Reference Include="TVDatabase">
       <SpecificVersion>False</SpecificVersion>
@@ -141,7 +141,7 @@
     </Reference>
     <Reference Include="Utils">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
+      <HintPath>..\External\Utils.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
