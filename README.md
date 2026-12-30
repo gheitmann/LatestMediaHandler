@@ -7,8 +7,14 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/LatestMediaHandler-2.5.0.2028.mpe1` - install it from MediaPortal Configuration via
-*Extensions -> File -> Install package*.
+Install `dist/LatestMediaHandler-2.5.0.2028.mpe1` from MediaPortal Configuration
+via *Extensions -> File -> Install package*. The MPE1 package is produced by the
+repo-local packaging script from `packaging/mpe1.json` after building the DLL:
+
+```
+python tools/build_mpe1.py --config packaging/mpe1.json --output dist/LatestMediaHandler-2.5.0.2028.mpe1
+python tools/verify_mpe1.py dist/LatestMediaHandler-2.5.0.2028.mpe1
+```
 
 ## Building
 
@@ -29,7 +35,10 @@ msbuild LatestMediaHandler/LatestMediaHandler.csproj /t:Rebuild /p:Configuration
 
 ## Skins
 
-The package ships only the plugin payload and no `%Skin%` files. The maintained
-MediaPortal 1.39 skins carry this plugin's layouts and media.
+The package ships only the plugin payload and no `%Skin%` files. Maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media; the generic
+`%Skin%\Generic\LatestMediaHandler.SkinSettings.xml` placeholder was removed in
+2.5.0.2027, so skins without their own SkinSettings file no longer receive one
+automatically.
 
 Origin and licence: see `NOTICE.md`.
